@@ -5,7 +5,7 @@ import time
 
 app = Flask(__name__)
 
-TOKEN = "8918402510:AAHFDwC3XWKBYz8PuLJhBIjhnHp9xP9fFb0"
+TOKEN = "8918402510:AAEJev0roRL2D-tCvNAnYZ_tn6SO23bY3uo"
 CHAT_ID = "8382056182"
 
 HTML = '''
